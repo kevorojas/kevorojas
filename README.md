@@ -60,11 +60,11 @@ Ingeniero **DevOps / Cloud**. Trabajo con infraestructura en producción: **Kube
 ## 🎥 Últimos videos de YouTube
 
 <!-- YT:START -->
+- [Noticias de la semana DevOps · Parte 2 #devops #kubernetes #aws #argocd #jenkins #github](https://www.youtube.com/shorts/RCv_N2GN33c)
 - [Tu primer workflow: ¿cuándo se dispara? #devops #cicd #githubactions #github #yaml](https://www.youtube.com/shorts/68b8c9Ox0HE)
 - [Secretos en el build #contenedores #docker #podman #devops #secretos](https://www.youtube.com/shorts/da5yagScA5Y)
 - [Backups en Kubernetes con Velero #kubernetes #devops #velero #backup #gitops](https://www.youtube.com/shorts/1odW2W2ARBU)
 - [¿Qué es GitHub Actions? #devops #cicd #githubactions #github](https://www.youtube.com/shorts/Ng66Tqn6IZ0)
-- [¿Cómo importas una VM que ya existe a un módulo de Terraform? #devops #terraform #azure #iac](https://www.youtube.com/shorts/NHZwsWFmEP4)
 <!-- YT:END -->
 
 <div align="right">
