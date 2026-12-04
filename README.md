@@ -60,11 +60,11 @@ Ingeniero **DevOps / Cloud**. Trabajo con infraestructura en producción: **Kube
 ## 🎥 Últimos videos de YouTube
 
 <!-- YT:START -->
+- [Redes entre contenedores #contenedores #docker #podman #devops #redes](https://www.youtube.com/shorts/F6HFRDLHDVg)
 - [Volúmenes y bind mounts #contenedores #docker #podman #devops #volumenes](https://www.youtube.com/shorts/gJ5O2ugi21s)
 - [El ciclo de vida de un contenedor #contenedores #docker #podman #devops #ciclodevida](https://www.youtube.com/shorts/OBwYhqHUEWM)
 - [Noticias de la semana DevOps · Parte 2 #devops #kubernetes #aws #argocd #jenkins #github](https://www.youtube.com/shorts/RCv_N2GN33c)
 - [Tu primer workflow: ¿cuándo se dispara? #devops #cicd #githubactions #github #yaml](https://www.youtube.com/shorts/68b8c9Ox0HE)
-- [Secretos en el build #contenedores #docker #podman #devops #secretos](https://www.youtube.com/shorts/da5yagScA5Y)
 <!-- YT:END -->
 
 <div align="right">
