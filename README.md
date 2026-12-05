@@ -60,11 +60,11 @@ Ingeniero **DevOps / Cloud**. Trabajo con infraestructura en producción: **Kube
 ## 🎥 Últimos videos de YouTube
 
 <!-- YT:START -->
+- [¿Qué es Azure y cómo se organiza? #azure #cloud #nube #devops](https://www.youtube.com/shorts/YexPzSHvpr0)
 - [Docker Sandboxes paso a paso: tu agente de IA en su propia máquina virtual](https://www.youtube.com/watch?v=I6d2bMnxnq8)
 - [Docker Sandboxes: agentes de IA aislados en su propia máquina virtual #docker #devops #ia](https://www.youtube.com/shorts/91JXwNauorM)
 - [Redes entre contenedores #contenedores #docker #podman #devops #redes](https://www.youtube.com/shorts/F6HFRDLHDVg)
 - [Volúmenes y bind mounts #contenedores #docker #podman #devops #volumenes](https://www.youtube.com/shorts/gJ5O2ugi21s)
-- [El ciclo de vida de un contenedor #contenedores #docker #podman #devops #ciclodevida](https://www.youtube.com/shorts/OBwYhqHUEWM)
 <!-- YT:END -->
 
 <div align="right">
