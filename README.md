@@ -60,11 +60,11 @@ Ingeniero **DevOps / Cloud**. Trabajo con infraestructura en producción: **Kube
 ## 🎥 Últimos videos de YouTube
 
 <!-- YT:START -->
+- [¿Qué es Microsoft Entra ID? #azure #cloud #nube #devops #entraid](https://www.youtube.com/shorts/1etKq7b9-l8)
+- [Variables, locals y outputs en Terraform #terraform #iac #devops #docker #azure](https://www.youtube.com/shorts/9bWLaSO1syE)
 - [¿Cuánto cuesta Azure y cómo no llevarte un susto? #azure #cloud #nube #devops #costos](https://www.youtube.com/shorts/xVwqukz5uj0)
 - [¿Qué es el state de Terraform? #terraform #iac #devops #git](https://www.youtube.com/shorts/3ag08p1KlLA)
 - [¿Qué son las regiones y las zonas en Azure? #azure #cloud #nube #devops #regiones](https://www.youtube.com/shorts/TwkVehdz1Ds)
-- [Tu primer recurso con Terraform #terraform #iac #devops #docker #opentofu](https://www.youtube.com/shorts/KKsWdpz7m8w)
-- [¿Qué es Azure y cómo se organiza? #azure #cloud #nube #devops](https://www.youtube.com/shorts/YexPzSHvpr0)
 <!-- YT:END -->
 
 <div align="right">
